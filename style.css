@@ -20,6 +20,22 @@ nav{
     background-color: darkcyan;
 
     height: 10vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#nav_list{
+    display: flex;
+    gap: 5vw;
+
+    list-style: none;
+}
+
+.nav_anchor{
+    text-decoration: none;
+    color: black;
 }
 
 #hero , #info {
