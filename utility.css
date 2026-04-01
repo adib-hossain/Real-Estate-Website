@@ -24,3 +24,15 @@
 .project_card img{
     width: 100%;
 }
+
+.paragraph{
+    padding: 1vh;
+}
+
+.paragraph h4{
+    margin-bottom: 1vh;
+}
+
+.paragraph p{
+    margin-bottom: 1vh;
+}
