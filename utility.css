@@ -1,0 +1,26 @@
+.flex_centered{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project_card{
+    background-color: darkblue;
+
+    display: grid;
+    grid-template-rows: 20vh 10vh;
+    row-gap: 1vh;
+
+    margin-left: 1vw;
+    margin-right: 1vw;
+
+    padding: 1vh;
+
+    overflow: hidden;
+
+    max-height: 35vh;
+}
+
+.project_card img{
+    width: 100%;
+}

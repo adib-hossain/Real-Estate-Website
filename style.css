@@ -3,6 +3,7 @@
     padding: 0;
 }
 
+
 header{
     background-color: darkblue;
 
@@ -64,6 +65,9 @@ aside{
     background-color: darkgreen;
 
     flex: 1;
+
+    display: grid;
+    grid-template-rows: 10vh 40vh 40vh;
 }
 
 main{
