@@ -86,8 +86,22 @@ main{
     padding: 2vh;
 
     display: grid;
-    grid-template-rows: 15vh 40vh;
+    grid-template-rows: auto;
+
+    font-size: 1.5rem;
     
+}
+
+.infoCardSection{
+    padding: 2vw;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 5vh;
+    row-gap: 2vh;
+
+    height: 100vh;
 }
 
 

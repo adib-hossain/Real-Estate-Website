@@ -36,3 +36,14 @@
 .paragraph p{
     margin-bottom: 1vh;
 }
+
+.info_card{
+    padding: 1vh;
+
+    text-align: center;
+
+    display: grid;
+    grid-template-rows: 10vh 1fr;
+
+    box-shadow: 0px 2px 5px black;
+}
