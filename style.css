@@ -82,7 +82,6 @@ main{
 
     flex: 4;
 
-    height: 150vh;
     padding: 2vh;
 
     display: grid;
@@ -101,7 +100,7 @@ main{
     column-gap: 5vh;
     row-gap: 2vh;
 
-    height: 100vh;
+    height: 110vh;
 }
 
 
