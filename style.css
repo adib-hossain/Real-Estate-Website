@@ -75,6 +75,8 @@ aside{
 
     display: grid;
     grid-template-rows: 10vh 40vh 40vh;
+
+    font-size: 1.2rem;
 }
 
 main{
