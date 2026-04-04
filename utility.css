@@ -53,7 +53,7 @@
     box-shadow: 0px 2px 5px black;
 }
 
-.Manpower_info_Card{
+.Manpower_info_Card , .Office_info_Card{
     padding: 1vh;
     height: 90%;
 
@@ -66,7 +66,7 @@
     overflow: hidden;
 }
 
-.Manpower_info_Card img{
+.Manpower_info_Card img , .Office_info_Card img{
     width: 100%;
     max-height: 90%;
 }
